@@ -1,4 +1,3 @@
-### Correcciones por cada entrega
 
 **ENTREGA 1:**
 
